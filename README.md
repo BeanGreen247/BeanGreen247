@@ -2,7 +2,7 @@
 
 **Analytics & Data Platforms Specialist @ ČEZ Distribuce a.s.**
 
-Linux · Windows · Git · Ansible · Python · SQL · Data Engineering
+Linux · Windows · Git · Ansible · C++ · Python · SQL · Data Engineering
 
 ---
 
