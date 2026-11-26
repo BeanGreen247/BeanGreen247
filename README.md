@@ -1,25 +1,8 @@
-<div align="center">
-
 # Tomáš Mozdřeň
-
-**Analytics & Data Platforms Specialist @ ČEZ Distribuce a.s.**
-
-Open-source advocate. Focused on automation and monitoring tools for Linux and hybrid infrastructure.
-
-[![Website](https://img.shields.io/badge/Website-beangreen247.xyz-1f6feb?style=flat-square&logo=firefox-browser&logoColor=white)](https://beangreen247.xyz/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Tomáš_Mozdřeň-0a66c2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tom%C3%A1%C5%A1-mozd%C5%99e%C5%88-3382b71a6/)
-[![Linktree](https://img.shields.io/badge/Linktree-BeanGreen247-43e55e?style=flat-square&logo=linktree&logoColor=white)](https://linktr.ee/BeanGreen247)
-[![CV](https://img.shields.io/badge/CV-PDF-555?style=flat-square&logo=readme&logoColor=white)](https://beangreen247.xyz/documents/cv.pdf)
-
-[![Email](https://img.shields.io/badge/Email-mozdrent@gmail.com-ea4335?style=flat-square&logo=gmail&logoColor=white)](mailto:mozdrent@gmail.com)
-[![Secondary email](https://img.shields.io/badge/Secondary-mozdrent.main@gmail.com-ea4335?style=flat-square&logo=gmail&logoColor=white)](mailto:mozdrent.main@gmail.com)
-[![Business email](https://img.shields.io/badge/Business-mozdrent.business@outlook.com-0078d4?style=flat-square&logo=microsoft-outlook&logoColor=white)](mailto:mozdrent.business@outlook.com)
-
-</div>
 
 ## I've moved my repositories
 
-**As of 23 November 2026 all my public and private projects live on my own self-hosted git platform, not on GitHub, after almost eight years there (I joined on 13 January 2019):**
+**As of 23 November 2026 all my public and private projects live on my own self-hosted git platform, not on GitHub, after almost eight years there (I joined on 13 January 2019). Updated 26 November 2026 — GitHub has already given me two more reasons not to look back.**
 
 **<https://git.bean247.xyz/bean>**
 
@@ -41,7 +24,11 @@ Short version of why, in my own words; the long version with every source is in 
 1. **Reliability.** GitHub's own status feed lists 50 incidents between 1 October and 19 November 2026, 19 of them rated major or critical, with Actions affected
    in 22. An unofficial tracker that rebuilds uptime from GitHub's own status reports puts the last 90 days at 92.9% when every incident counts
    (99.4% for Git operations alone, 98.5% for Actions). The same tracker shows 2024 at 97.5% and 2026 at 90.7%. These are strict measures and I explain
-   their limits in the long text, but the direction is not in doubt, and GitHub itself publishes monthly reliability reports about it.
+   their limits in the long text, but the direction is not in doubt, and GitHub itself publishes monthly reliability reports about it. **I did not even
+   have to wait a week to make the point for me:** on 25 November 2026 GitHub had a *critical*, platform-wide incident ("Investigating degraded experiences
+   across GitHub products") that touched API Requests, Issues, Pages, Git Operations, Webhooks, Actions, Packages *and* Pull Requests at once, plus a
+   separate critical outage of Code Completions, and a third LFS degradation that ran into the morning of the 26th — the day I'm writing this update.
+   Three incidents, one of them nearly all-services-down, in under 36 hours. This is not a one-off; it is the pattern I left for.
 2. **Direction of the product.** The Zig project, which left in November 2025, wrote that "Actions has inexcusable bugs while being completely neglected"
    and that GitHub was "aggressively pushing" Copilot features. AI-generated pull requests are a burden for maintainers, and GitHub's own blog
    now describes giving maintainers the option to "limit pull request creation to collaborators or disable pull requests entirely".
@@ -53,25 +40,4 @@ Short version of why, in my own words; the long version with every source is in 
 5. **Control.** I want my source of truth, my backups, my access control and my uptime in my own hands, on hardware I can see, with every
    security decision written down and tested.
 
-I am not telling anyone else what to do; GitHub works for many people. This is simply where my code lives from now on. More detail on the move and on Vetrino itself is on [my site](https://beangreen247.xyz/).
-
-## Stack
-
-![Linux](https://img.shields.io/badge/Linux-222?style=flat-square&logo=linux&logoColor=white)
-![Git](https://img.shields.io/badge/Git-f05032?style=flat-square&logo=git&logoColor=white)
-![Ansible](https://img.shields.io/badge/Ansible-ee0000?style=flat-square&logo=ansible&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599c?style=flat-square&logo=cplusplus&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776ab?style=flat-square&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square&logo=postgresql&logoColor=white)
-![Data Engineering](https://img.shields.io/badge/Data_Engineering-444?style=flat-square)
-
-## Goals
-
-- [ ] Get proficient in C++ by the end of 2027, or the beginning of 2028, with a focus on performance-oriented programming.
-- [ ] Advance infrastructure automation with Ansible and enhance data-driven operations across platforms (part of my profession).
-- [x] Reach an advanced level of AI tool usage.
-
-## Open-source support
-
-![Projects Backed](https://img.shields.io/badge/dynamic/json?url=https://gist.githubusercontent.com/BeanGreen247/9d4390c70565eeda217a4a2e72d33fec/raw/sponsored_projects.json&label=projects%20backed&query=$.totals.count&style=flat-square)
-![One-Time Donations](https://img.shields.io/badge/dynamic/json?url=https://gist.githubusercontent.com/BeanGreen247/9d4390c70565eeda217a4a2e72d33fec/raw/sponsored_projects.json&label=one-time%20donations&query=$.totals.oneTimeUsd&prefix=$&style=flat-square)
+I am not telling anyone else what to do; GitHub works for many people. This is simply where my own code lives from now on. **I'm not leaving GitHub itself** — I'll still open issues and send pull requests to other people's projects here, this account stays active for that. It's just that nothing of mine gets hosted here anymore. More detail on the move and on Vetrino itself is on [my site](https://beangreen247.xyz/).

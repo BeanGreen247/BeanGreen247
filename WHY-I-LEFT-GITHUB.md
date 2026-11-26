@@ -1,6 +1,6 @@
 # Why I left GitHub, and why it was the right move for me
 
-*Written 23 November 2026. This is a personal opinion piece with sources (and, in section 2a, my own notes). Facts carry a link and a date; opinions are marked as mine. Every number from a
+*Written 23 November 2026, updated 26 November 2026. This is a personal opinion piece with sources (and, in section 2a, my own notes). Facts carry a link and a date; opinions are marked as mine. Every number from a
 status page or tracker can be recomputed with [`github-uptime.py`](github-uptime.py) (it downloads the same public data), and the "Method and limits" section
 says what each number does and does not mean. Where I could not verify something myself I say so, or I left it out.*
 
@@ -15,11 +15,13 @@ I left one I used every day for almost eight years.
 I moved all 41 repositories of my GitHub account to a git server I run myself. I did not do it in anger on a single bad day. I did it because several
 things lined up, and because the cost of moving turned out to be small:
 
-1. **GitHub got measurably less reliable over the last year and a half.** GitHub's own status feed lists 50 incidents in the 49 days from 1 October to
+1. **GitHub got measurably less reliable over the last year and a half, and it did not slow down for my announcement.** GitHub's own status feed lists 50 incidents in the 49 days from 1 October to
    19 November 2026, 19 of them rated *major* or *critical* (together about 32 hours, overlaps not merged), and Actions is named in 22 of the 50. An unofficial tracker
    that rebuilds uptime from GitHub's own status reports shows the platform at 97.5% in 2024, 93.8% in 2025 and 90.7% in 2026 so far. By that strict
    measure the last 90 days are 92.9%; looking only at Git operations it is 99.4%, for Actions 98.5%, for pull requests 98.7%. GitHub itself publishes monthly
-   reports about the problem and a trade-press analysis counts roughly one significant disruption a week.
+   reports about the problem and a trade-press analysis counts roughly one significant disruption a week. In the week after I first published this piece, GitHub added a
+   *critical*, nearly all-services-down incident (API Requests, Issues, Pages, Git Operations, Webhooks, Actions, Packages and Pull Requests, all at once, on 25 November),
+   a second critical outage of Code Completions the same day, and an LFS degradation that ran into the next morning. See §1.6 for the count as it now stands.
 2. **The direction of the product is not mine.** Projects that left before me describe a neglected Actions, Copilot pushed into every corner, and
    a flood of AI-generated pull requests. GitHub was folded into Microsoft's CoreAI organisation in 2025. I want a tool whose roadmap is "host and
    protect my code", not "sell AI".
@@ -32,6 +34,10 @@ things lined up, and because the cost of moving turned out to be small:
 
 The move itself: 41 repositories, 320 MB, copied with every branch and tag; I compared the branches and tags of all 41 copies against the originals and ran
 `git fsck` on every one. A few things do not come across with git (issues, release downloads, gists) and I list them honestly below.
+
+To be clear about what this is and is not: I am not deleting my GitHub account or stepping away from GitHub as a place I show up. I will keep opening issues
+and sending pull requests to other people's projects here, same as before. What changes is that none of *my own* repositories are hosted here anymore, and
+I won't be maintaining or updating the copies that are still visible under my account.
 
 ---
 
@@ -109,6 +115,25 @@ Incidents per month (non-maintenance): Oct 2025 22, Nov 17, Dec 17, Jan 2026 24,
 
 My opinion, clearly marked: I do not need a platform to be perfect, I need it to be predictable, and a year in which Actions alone had 55 incidents, weekly major events,
 and a status page I have to cross-check against third parties is not what I want as the home of my only copy of my work.
+
+### 1.6 What happened since I wrote this (20–26 November 2026)
+
+I said above that the trend is what matters, not any single week. Here is the week right after I moved, from GitHub's own status feed
+(<https://www.githubstatus.com/api/v2/incidents.json>, re-checked 26 November 2026) and from the tracker's `parsed/downtime_windows.csv`
+(<https://raw.githubusercontent.com/mrshu/github-statuses/master/parsed/downtime_windows.csv>):
+
+| Date (UTC) | Incident | Impact | Duration |
+|---|---|---|---|
+| 24 Nov | Degraded availability for MAI Code 2 in Copilot | minor | 30 min |
+| 25 Nov, 00:08–01:15 | Disruption with Code Completions and Next Edit Suggestions | **critical** | 67 min |
+| 25 Nov, 11:58–12:03 | "MAI Code 2 Degredation" (GitHub's own spelling) | minor | 5 min |
+| 25 Nov, 15:55–16:52 | Investigating degraded experiences across GitHub products — API Requests, Issues, Pages, Git Operations, Webhooks, Actions, Packages, Pull Requests | **critical** | 57 min |
+| 25–26 Nov, 23:06–00:43 | LFS degradation for some customers | minor | 97 min |
+
+That is five more incidents in six days, two of them critical, one of the critical ones naming eight affected components at the same time, which by GitHub's own
+severity scale is about as close to "most of the site is down" as the status page admits to. This is not me cherry-picking a bad week to make a point after the
+fact: it is the first week after the point was already made. My opinion, now even more clearly marked: I left a platform that cannot go six days without a
+critical incident, and nothing about this one week gives me a reason to regret it. If anything, I regret not doing this sooner.
 
 ---
 
