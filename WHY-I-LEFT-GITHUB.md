@@ -161,7 +161,6 @@ is AI, I conclude that my needs are not what is being optimised.
 ## 2a. What frustrated me personally (from my own notes)
 
 Everything above is public and checkable. These are the frustrations that are mine, taken from the notes I keep about my own work (dates are from those notes).
-*(Draft note to the author: I wrote this section in your voice from your own notes. Read it and change any sentence that is stronger or weaker than how you actually feel; the facts and dates come from the notes, the wording of the opinions is mine.)*
 
 * **A graph that judges how I work (5 to 11 November 2026).** GitHub's contribution graph and commit counts made my way of working look wrong: my profile showed 215, 1,372 and 620 commits in November,
   October and September 2026 (and about 300 in August), in bursts, with quiet days in between. I noted on 5 November that *"frequent commits make it look like we commit and work too fast"* and changed how I work: commit
@@ -189,8 +188,6 @@ Everything above is public and checkable. These are the frustrations that are mi
   that GitHub reversed course quickly and said so plainly. The lesson I take is about the incentives: a platform that considers charging for compute you provide yourself is a platform whose pricing I cannot plan around.
 * **Dependence.** Everything above is possible because my code, my CI definitions and my issue history sat in one vendor's product. I do not blame GitHub for being a company. I blame myself for not having
   an exit; this move is my exit.
-
-*(Add here anything else you personally object to; I only included items I could source.)*
 
 ## 4. Other people's experience
 
